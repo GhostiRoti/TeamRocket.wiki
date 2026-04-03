@@ -2,7 +2,7 @@
 - [PRD](https://docs.google.com/document/d/1IdabAe885R589m4nEzICvpH_icH8tQpuTtFNT0X55Xs/edit?usp=sharing)
 - [ADD](https://docs.google.com/document/d/1545FrxBEFm8dOXLPbIuRVWkcU58lHrK0eKdMFFPrMco/edit?tab=t.0)
 - [FRD](https://docs.google.com/document/d/1FxxeRZXeoVhaQTVhzecST5zD-Qqd2zjhe1iPXJoOPGc/edit?tab=t.0#heading=h.w0qq5oi8taiv)
-- [Pokédex User Flow](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fumadesai217%2FTeamRocket%2FPokedex-process-flow.drawio)
+- [Pokédex User Flow](https://app.diagrams.net/#G1Lvq_AWmepjkoRvwDt-IHH3m90n5bHd2T#%7B%22pageId%22%3A%22cWNQKPhcyqQ52GHN3YZq%22%7D)
 - [Architecture](https://docs.google.com/document/d/1545FrxBEFm8dOXLPbIuRVWkcU58lHrK0eKdMFFPrMco/edit?tab=t.0)
 - [Ethical,Legal,Security](https://docs.google.com/document/d/1Uk_SN1qKAxSSt5saOHNpLGmRVtkORLqqU5bZcD7TL5U/edit?tab=t.0)
 - [Mock-up](https://www.figma.com/design/lliXLktShioXi3TgWDjS7l/Pok%C3%A9dex?m=auto&t=bYrp89MeTZcO9183-6)
