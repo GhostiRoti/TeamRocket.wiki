@@ -8,3 +8,4 @@
 - [Mock-up](https://www.figma.com/design/lliXLktShioXi3TgWDjS7l/Pok%C3%A9dex?m=auto&t=bYrp89MeTZcO9183-6)
 - [Database Design](https://cdn.discordapp.com/attachments/1415124543084826646/1489458475703472298/image.png?ex=69d07dcd&is=69cf2c4d&hm=5b1ebb97adc95cf0db662665f9a53483fabd6ad56d23e5f6fb8337fdcd2c7b6d&)
 - [Module, UI Design, AI Integration](https://docs.google.com/document/d/1pFmZZ-xG4qVikzc-lj9TL-Oah1UDj9Wk/edit?usp=sharing&ouid=113160839044708016091&rtpof=true&sd=true)
+- [API Design] (https://docs.google.com/document/d/1KLnqq9O7BHd__3RhIAZOCZD_DfbtYeuwQF1OwC9FabA/edit?usp=drive_link)
